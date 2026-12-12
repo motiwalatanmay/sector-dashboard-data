@@ -36599,3 +36599,153 @@ Saved /home/runner/work/sector-dashboard-data/sector-dashboard-data/sector_data.
 2026-12-11 04:39:05,645  INFO      ────────────────────────────────────────────────────────────
 2026-12-11 04:39:05,645  INFO      Pipeline finished  2026-12-11 10:09 IST
 2026-12-11 04:39:05,645  INFO      ────────────────────────────────────────────────────────────
+2026-12-12 04:25:35,922  INFO      ────────────────────────────────────────────────────────────
+2026-12-12 04:25:35,922  INFO      Pipeline started  2026-12-12 09:55 IST
+2026-12-12 04:25:35,922  INFO      ────────────────────────────────────────────────────────────
+2026-12-12 04:25:35,922  INFO      
+[0/4]  Refreshing Screener medians…
+2026-12-12 04:25:35,976  INFO      scrape_medians: START  dry_run=False
+2026-12-12 04:25:35,977  INFO      [1/14] NIFTY 50 (id=1272594)
+2026-12-12 04:25:39,517  INFO            3Y=22.0  5Y=21.9  10Y=23.2
+2026-12-12 04:25:39,517  INFO      [2/14] NIFTY NEXT 50 (id=1272613)
+2026-12-12 04:25:42,641  INFO            3Y=21.6  5Y=22.3  10Y=26.5
+2026-12-12 04:25:42,641  INFO      [3/14] NIFTY SMALLCAP 250 (id=1275142)
+2026-12-12 04:25:45,710  INFO            3Y=30.8  5Y=28.3  10Y=30.1
+2026-12-12 04:25:45,710  INFO      [4/14] NIFTY MICROCAP 250 (id=1284386)
+2026-12-12 04:25:48,769  INFO            3Y=28.2  5Y=28.2  10Y=28.2
+2026-12-12 04:25:48,769  INFO      [5/14] NIFTY BANK (id=1272670)
+2026-12-12 04:25:51,861  INFO            3Y=14.7  5Y=15.7  10Y=21.9
+2026-12-12 04:25:51,861  INFO      [6/14] NIFTY PSU BANK (id=1272693)
+2026-12-12 04:25:54,931  INFO            3Y=8.0  5Y=8.2  10Y=8.3
+2026-12-12 04:25:54,932  INFO      [7/14] NIFTY AUTO (id=1272796)
+2026-12-12 04:25:58,023  INFO            3Y=26.1  5Y=29.4  10Y=30.4
+2026-12-12 04:25:58,023  INFO      [8/14] NIFTY REALTY (id=1272692)
+2026-12-12 04:26:01,108  INFO            3Y=43.9  5Y=45.2  10Y=48.9
+2026-12-12 04:26:01,108  INFO      [9/14] NIFTY IT (id=1272649)
+2026-12-12 04:26:04,205  INFO            3Y=27.4  5Y=26.8  10Y=25.1
+2026-12-12 04:26:04,205  INFO      [10/14] NIFTY INFRA (id=1272689)
+2026-12-12 04:26:07,328  INFO            3Y=22.0  5Y=21.4  10Y=23.0
+2026-12-12 04:26:07,328  INFO      [11/14] NIFTY PHARMA (id=1272672)
+2026-12-12 04:26:10,407  INFO            3Y=35.1  5Y=33.7  10Y=35.1
+2026-12-12 04:26:10,408  INFO      [12/14] NIFTY FMCG (id=1272711)
+2026-12-12 04:26:13,491  INFO            3Y=42.2  5Y=41.8  10Y=42.0
+2026-12-12 04:26:13,491  INFO      [13/14] NIFTY METAL (id=1272797)
+2026-12-12 04:26:16,610  INFO            3Y=20.2  5Y=19.1  10Y=15.8
+2026-12-12 04:26:16,610  INFO      [14/14] NIFTY ENERGY (id=1272671)
+2026-12-12 04:26:19,721  INFO            3Y=14.9  5Y=14.1  10Y=14.1
+2026-12-12 04:26:19,723  INFO      wrote medians_curated.json (14 sectors)
+2026-12-12 04:26:19,723  INFO      scrape_medians: DONE
+2026-12-12 04:26:19,723  INFO             Medians refreshed successfully
+2026-12-12 04:26:19,723  INFO      
+[1/4]  Fetching from NSE India…
+2026-12-12 04:26:19,725  INFO      NSE: warming up session (homepage hit)…
+2026-12-12 04:26:25,976  ERROR     NSE allIndices failed: Expecting value: line 1 column 1 (char 0)
+2026-12-12 04:26:30,725  WARNING   NSE missing price for 'NIFTY 50' — trying yfinance
+2026-12-12 04:26:31,490  INFO        yfinance fallback NIFTY 50: 25921.8
+2026-12-12 04:26:35,135  INFO        ✓  NIFTY 50                   price=25921.8  pe=None  earn=None  src=yfinance_price_only
+2026-12-12 04:26:39,880  WARNING   NSE missing price for 'NIFTY NEXT 50' — trying yfinance
+2026-12-12 04:26:40,009  INFO        yfinance fallback NIFTY NEXT 50: 73612.55
+2026-12-12 04:26:42,563  INFO        ✓  NIFTY NEXT 50              price=73612.55  pe=None  earn=None  src=yfinance_price_only
+2026-12-12 04:26:46,175  WARNING   NSE missing price for 'NIFTY SMALLCAP 250' — trying yfinance
+2026-12-12 04:26:48,844  WARNING     ✗  NIFTY SMALLCAP 250         no data
+2026-12-12 04:26:51,533  WARNING   NSE missing price for 'NIFTY MICROCAP 250' — trying yfinance
+2026-12-12 04:26:53,825  WARNING     ✗  NIFTY MICROCAP 250         no data
+2026-12-12 04:26:57,785  WARNING   NSE missing price for 'NIFTY BANK' — trying yfinance
+2026-12-12 04:26:57,897  INFO        yfinance fallback NIFTY BANK: 64552.9
+2026-12-12 04:27:00,013  INFO        ✓  NIFTY BANK                 price=64552.9  pe=None  earn=None  src=yfinance_price_only
+2026-12-12 04:27:03,076  WARNING   NSE missing price for 'NIFTY PSU BANK' — trying yfinance
+2026-12-12 04:27:06,315  WARNING     ✗  NIFTY PSU BANK             no data
+2026-12-12 04:27:09,675  WARNING   NSE missing price for 'NIFTY AUTO' — trying yfinance
+2026-12-12 04:27:13,477  WARNING     ✗  NIFTY AUTO                 no data
+2026-12-12 04:27:15,801  WARNING   NSE missing price for 'NIFTY REALTY' — trying yfinance
+2026-12-12 04:27:18,900  WARNING     ✗  NIFTY REALTY               no data
+2026-12-12 04:27:21,159  WARNING   NSE missing price for 'NIFTY IT' — trying yfinance
+2026-12-12 04:27:24,123  WARNING     ✗  NIFTY IT                   no data
+2026-12-12 04:27:28,818  WARNING   NSE missing price for 'NIFTY INFRASTRUCTURE' — trying yfinance
+2026-12-12 04:27:31,944  WARNING     ✗  NIFTY INFRA                no data
+2026-12-12 04:27:35,494  WARNING   NSE missing price for 'NIFTY PHARMA' — trying yfinance
+2026-12-12 04:27:37,775  WARNING     ✗  NIFTY PHARMA               no data
+2026-12-12 04:27:40,338  WARNING   NSE missing price for 'NIFTY FMCG' — trying yfinance
+2026-12-12 04:27:42,853  WARNING     ✗  NIFTY FMCG                 no data
+2026-12-12 04:27:47,359  WARNING   NSE missing price for 'NIFTY METAL' — trying yfinance
+2026-12-12 04:27:50,274  WARNING     ✗  NIFTY METAL                no data
+2026-12-12 04:27:54,459  WARNING   NSE missing price for 'NIFTY ENERGY' — trying yfinance
+2026-12-12 04:27:56,517  WARNING     ✗  NIFTY ENERGY               no data
+2026-12-12 04:28:00,825  INFO      fetch_all complete: 3/14 sectors with data
+2026-12-12 04:28:00,827  INFO             3/14 sectors with live data
+2026-12-12 04:28:00,827  INFO      
+[2/4]  Running pipeline (append ts → recompute stats → save JSON)…
+2026-12-12 04:28:00,837  INFO      Loaded /home/runner/work/sector-dashboard-data/sector-dashboard-data/sector_data.json  (38 KB)
+2026-12-12 04:28:00,838  INFO      Loaded medians_curated.json — 14 sectors with curated medians from screener (scraped_at=2026-12-12T09:56:19.721918+05:30)
+2026-12-12 04:28:00,838  INFO      
+  NIFTY 50
+2026-12-12 04:28:00,838  INFO          ts: updated 2026-12
+2026-12-12 04:28:00,838  INFO          pe=None  med5=22.06  gap=None  → fair
+2026-12-12 04:28:00,838  INFO      
+  NIFTY NEXT 50
+2026-12-12 04:28:00,838  INFO          ts: updated 2026-12
+2026-12-12 04:28:00,838  INFO          pe=None  med5=23.36  gap=None  → fair
+2026-12-12 04:28:00,838  INFO      
+  NIFTY SMALLCAP 250
+2026-12-12 04:28:00,838  WARNING       no price data — skipping this sector today
+2026-12-12 04:28:00,838  INFO      
+  NIFTY MICROCAP 250
+2026-12-12 04:28:00,838  WARNING       no price data — skipping this sector today
+2026-12-12 04:28:00,838  INFO      
+  NIFTY BANK
+2026-12-12 04:28:00,838  INFO          ts: skip 2026-12 — not a quarter-end month
+2026-12-12 04:28:00,838  INFO          pe=None  med5=16.18  gap=None  → fair
+2026-12-12 04:28:00,838  INFO      
+  NIFTY PSU BANK
+2026-12-12 04:28:00,838  WARNING       no price data — skipping this sector today
+2026-12-12 04:28:00,838  INFO      
+  NIFTY AUTO
+2026-12-12 04:28:00,838  WARNING       no price data — skipping this sector today
+2026-12-12 04:28:00,838  INFO      
+  NIFTY REALTY
+2026-12-12 04:28:00,838  WARNING       no price data — skipping this sector today
+2026-12-12 04:28:00,839  INFO      
+  NIFTY IT
+2026-12-12 04:28:00,839  WARNING       no price data — skipping this sector today
+2026-12-12 04:28:00,839  INFO      
+  NIFTY INFRA
+2026-12-12 04:28:00,839  WARNING       no price data — skipping this sector today
+2026-12-12 04:28:00,839  INFO      
+  NIFTY PHARMA
+2026-12-12 04:28:00,839  WARNING       no price data — skipping this sector today
+2026-12-12 04:28:00,839  INFO      
+  NIFTY FMCG
+2026-12-12 04:28:00,839  WARNING       no price data — skipping this sector today
+2026-12-12 04:28:00,839  INFO      
+  NIFTY METAL
+2026-12-12 04:28:00,839  WARNING       no price data — skipping this sector today
+2026-12-12 04:28:00,839  INFO      
+  NIFTY ENERGY
+2026-12-12 04:28:00,839  WARNING       no price data — skipping this sector today
+2026-12-12 04:28:00,843  INFO      
+Saved /home/runner/work/sector-dashboard-data/sector-dashboard-data/sector_data.json  (38 KB)  generated_at=2026-12-12T09:58:00.838169+05:30
+2026-12-12 04:28:00,843  INFO      
+  Sector                    PE      Med5    Gap     Class
+2026-12-12 04:28:00,843  INFO        ────────────────────────────────────────────────────────────
+2026-12-12 04:28:00,843  INFO        NIFTY BANK                 —       15.7     —        fair
+2026-12-12 04:28:00,843  INFO        NIFTY PSU BANK             8.48    8.5      +1.3%    fair
+2026-12-12 04:28:00,843  INFO        NIFTY AUTO                 30.62   29.4     +6.9%    fair
+2026-12-12 04:28:00,843  INFO        NIFTY REALTY               35.18   50.0     -28.6%   cheap
+2026-12-12 04:28:00,843  INFO        NIFTY IT                   22.47   27.8     -17.5%   fair
+2026-12-12 04:28:00,843  INFO        NIFTY INFRA                20.67   21.3     -5.4%    fair
+2026-12-12 04:28:00,843  INFO        NIFTY PHARMA               33.14   33.3     -1.7%    fair
+2026-12-12 04:28:00,843  INFO        NIFTY FMCG                 34.06   42.2     -19.8%   fair
+2026-12-12 04:28:00,843  INFO        NIFTY METAL                20.74   18.9     +9.5%    fair
+2026-12-12 04:28:00,843  INFO        NIFTY ENERGY               15.24   13.5     +9.8%    fair
+2026-12-12 04:28:00,843  INFO        NIFTY 50                   —       21.9     —        fair
+2026-12-12 04:28:00,843  INFO        NIFTY NEXT 50              —       22.3     —        fair
+2026-12-12 04:28:00,843  INFO        NIFTY MICROCAP 250         25.4    28.6     -11.2%   fair
+2026-12-12 04:28:00,843  INFO        NIFTY SMALLCAP 250         28.06   28.2     -2.1%    fair
+2026-12-12 04:28:00,843  INFO      
+[3/4]  Pushing to GitHub…
+2026-12-12 04:28:00,844  ERROR     GITHUB_TOKEN is not set — skipping push.  Run: setx GITHUB_TOKEN ghp_your_token_here
+2026-12-12 04:28:00,844  WARNING          Push failed — data saved locally but NOT on GitHub
+2026-12-12 04:28:00,844  WARNING          Dashboard will continue using its embedded/cached data
+2026-12-12 04:28:00,844  INFO      ────────────────────────────────────────────────────────────
+2026-12-12 04:28:00,844  INFO      Pipeline finished  2026-12-12 09:58 IST
+2026-12-12 04:28:00,844  INFO      ────────────────────────────────────────────────────────────
