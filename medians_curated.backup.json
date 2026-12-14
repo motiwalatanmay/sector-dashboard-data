@@ -1,6 +1,6 @@
 {
   "source": "screener.in /api/company/{id}/chart/ (Index PE + Median Index PE)",
-  "scraped_at": "2026-12-12T09:56:19.721918+05:30",
+  "scraped_at": "2026-12-13T08:40:51.453260+05:30",
   "note": "Auto-scraped via scrape_medians.py. Values parsed from 'Median Index PE = X'.",
   "medians": {
     "NIFTY 50": {
@@ -47,7 +47,7 @@
     },
     "NIFTY REALTY": {
       "slug": "CNXREALTY",
-      "median3y": 43.9,
+      "median3y": 43.8,
       "median5y": 45.2,
       "median10y": 48.9
     },
@@ -79,7 +79,7 @@
       "slug": "CNXMETAL",
       "median3y": 20.2,
       "median5y": 19.1,
-      "median10y": 15.8
+      "median10y": 15.7
     },
     "NIFTY ENERGY": {
       "slug": "CNXENERY",
