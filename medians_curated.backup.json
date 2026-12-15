@@ -1,18 +1,18 @@
 {
   "source": "screener.in /api/company/{id}/chart/ (Index PE + Median Index PE)",
-  "scraped_at": "2026-12-13T08:40:51.453260+05:30",
+  "scraped_at": "2026-12-14T08:06:32.064240+05:30",
   "note": "Auto-scraped via scrape_medians.py. Values parsed from 'Median Index PE = X'.",
   "medians": {
     "NIFTY 50": {
       "slug": "NIFTY",
       "median3y": 22.0,
-      "median5y": 21.9,
+      "median5y": 21.8,
       "median10y": 23.2
     },
     "NIFTY NEXT 50": {
       "slug": "NIFTYJR",
-      "median3y": 21.6,
-      "median5y": 22.3,
+      "median3y": 21.5,
+      "median5y": 22.2,
       "median10y": 26.5
     },
     "NIFTY SMALLCAP 250": {
