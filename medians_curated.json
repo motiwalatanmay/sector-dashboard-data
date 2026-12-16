@@ -1,6 +1,6 @@
 {
   "source": "screener.in /api/company/{id}/chart/ (Index PE + Median Index PE)",
-  "scraped_at": "2026-12-15T14:22:16.704667+05:30",
+  "scraped_at": "2026-12-16T10:40:39.009206+05:30",
   "note": "Auto-scraped via scrape_medians.py. Values parsed from 'Median Index PE = X'.",
   "medians": {
     "NIFTY 50": {
@@ -31,7 +31,7 @@
       "slug": "BANKNIFTY",
       "median3y": 14.7,
       "median5y": 15.6,
-      "median10y": 21.9
+      "median10y": 21.8
     },
     "NIFTY PSU BANK": {
       "slug": "CNXPSUBANK",

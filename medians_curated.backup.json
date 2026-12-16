@@ -1,6 +1,6 @@
 {
   "source": "screener.in /api/company/{id}/chart/ (Index PE + Median Index PE)",
-  "scraped_at": "2026-12-14T08:06:32.064240+05:30",
+  "scraped_at": "2026-12-15T14:22:16.704667+05:30",
   "note": "Auto-scraped via scrape_medians.py. Values parsed from 'Median Index PE = X'.",
   "medians": {
     "NIFTY 50": {
@@ -17,9 +17,9 @@
     },
     "NIFTY SMALLCAP 250": {
       "slug": "NIFTYSMLCAP250",
-      "median3y": 30.8,
+      "median3y": 30.9,
       "median5y": 28.3,
-      "median10y": 30.1
+      "median10y": 30.2
     },
     "NIFTY MICROCAP 250": {
       "slug": "NIFTYMCAP250",
@@ -30,7 +30,7 @@
     "NIFTY BANK": {
       "slug": "BANKNIFTY",
       "median3y": 14.7,
-      "median5y": 15.7,
+      "median5y": 15.6,
       "median10y": 21.9
     },
     "NIFTY PSU BANK": {
@@ -48,7 +48,7 @@
     "NIFTY REALTY": {
       "slug": "CNXREALTY",
       "median3y": 43.8,
-      "median5y": 45.2,
+      "median5y": 45.1,
       "median10y": 48.9
     },
     "NIFTY IT": {
