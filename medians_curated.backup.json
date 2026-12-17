@@ -1,6 +1,6 @@
 {
   "source": "screener.in /api/company/{id}/chart/ (Index PE + Median Index PE)",
-  "scraped_at": "2026-12-16T10:40:39.009206+05:30",
+  "scraped_at": "2026-12-17T01:54:26.210964+05:30",
   "note": "Auto-scraped via scrape_medians.py. Values parsed from 'Median Index PE = X'.",
   "medians": {
     "NIFTY 50": {
@@ -24,8 +24,8 @@
     "NIFTY MICROCAP 250": {
       "slug": "NIFTYMCAP250",
       "median3y": 28.2,
-      "median5y": 28.2,
-      "median10y": 28.2
+      "median5y": 28.1,
+      "median10y": 28.1
     },
     "NIFTY BANK": {
       "slug": "BANKNIFTY",
@@ -65,7 +65,7 @@
     },
     "NIFTY PHARMA": {
       "slug": "CNXPHARMA",
-      "median3y": 35.1,
+      "median3y": 35.2,
       "median5y": 33.7,
       "median10y": 35.1
     },
