@@ -1,6 +1,6 @@
 {
   "source": "screener.in /api/company/{id}/chart/ (Index PE + Median Index PE)",
-  "scraped_at": "2026-12-23T23:35:17.469195+05:30",
+  "scraped_at": "2026-12-24T23:23:40.038047+05:30",
   "note": "Auto-scraped via scrape_medians.py. Values parsed from 'Median Index PE = X'.",
   "medians": {
     "NIFTY 50": {
@@ -53,7 +53,7 @@
     },
     "NIFTY IT": {
       "slug": "CNXIT",
-      "median3y": 27.4,
+      "median3y": 27.3,
       "median5y": 26.8,
       "median10y": 25.1
     },
